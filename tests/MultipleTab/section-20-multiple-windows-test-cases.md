@@ -53,7 +53,7 @@
 
 | S.No | Step | Action | Expected Result / Assertion |
 |---|---|---|---|
-| 1 | Navigate | Open `https://www.sreenidhirajakrishnan.com/practice#section-20` | Page loads; `Section 20: Multiple Windows` heading is visible |
+| 1 | Navigate | Open `c#section-20` | Page loads; `Section 20: Multiple Windows` heading is visible |
 | 2 | Check description | Read the text under the heading | Text is `Practise switching between window/tab handles after opening a new one.` |
 | 3 | Check button | Locate the open-tab button | Button is visible, enabled, and text is exactly `Open New Tab` |
 | 4 | Check attributes | Inspect the button | `id`, `data-testid` and `aria-label` match the values in section 1.1 |
