@@ -9,6 +9,7 @@ When the user provides a **topic** and a **site URL**:
    - Base test cases on the actual page behavior, DOM, visible text, and attributes where possible.
    - Include: preconditions, test data/locators, clear steps, and exact expected results.
    - Cover positive, negative, edge, state/reset, and cross-browser considerations where relevant.
+   - Keep test cases focused on the requested topic and the most commonly used Playwright APIs and methods for beginners; avoid advanced patterns (parallel execution, API calls, web‑authentication) unless explicitly asked for.
    - Do not write automation code unless the user explicitly asks for it.
 
 2. **User automates**
